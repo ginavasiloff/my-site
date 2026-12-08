@@ -7,6 +7,7 @@
 .home {
   display: block;
   min-width: fit-content;
+  padding: 1rem;
 }
 
 .navbar > ul {
@@ -33,6 +34,9 @@
 }
 
 @media (width >= 576px) {
+  .home {
+    padding: 0;
+  }
   .navbar {
     flex-direction: row;
     justify-content: space-between;
