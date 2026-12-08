@@ -4,7 +4,7 @@ import styles from './page.module.css'
 export default async function Home() {
   return (
     <section className={styles.home}>
-      <div className={styles.imageWrap}>
+      {/* <div className={styles.imageWrap}>
         <Image
           src="/gina.jpg"
           alt="Gina enjoying the sea spray at Milford Sound"
@@ -13,7 +13,7 @@ export default async function Home() {
           priority
           sizes="(max-width: 576px) , (max-width: 1200px) 50vw, 33vw"
         />
-      </div>
+      </div> */}
       <div className={styles.bio}>
         <div>
           <h2>About Me</h2>
