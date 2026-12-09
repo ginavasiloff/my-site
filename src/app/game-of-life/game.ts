@@ -1,6 +1,6 @@
-export const WIDTH = 750
-export const HEIGHT = 450
-const INITIAL_POPULATION = 20000
+export const WIDTH = 600
+export const HEIGHT = 300
+const INITIAL_POPULATION = 12000
 
 export type Cells = {
   [key: number]: number[]
