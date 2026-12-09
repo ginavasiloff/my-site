@@ -1,10 +1,10 @@
 .mainSection {
   width: 100%;
-  max-width: 500px;
 }
 
 .canvas {
-  background-color: powderblue;
+  background-color: black;
+  width: 100%;
 }
 .buttons {
   display: flex;

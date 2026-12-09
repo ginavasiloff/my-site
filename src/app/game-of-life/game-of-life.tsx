@@ -20,7 +20,10 @@ export const GameOfLife = () => {
 
   function draw() {
     const ctx = canvasRef.current?.getContext('2d')
+
     if (!ctx || !cells.current) return
+    ctx.fillStyle = '#90ee90'
+
     ctx.clearRect(0, 0, WIDTH * 2, HEIGHT * 2)
     Object.keys(cells.current).map((x) => {
       const row = cells.current ? cells.current[parseInt(x)] : []
